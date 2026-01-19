@@ -1,0 +1,192 @@
+/* Dashboard Navbar */
+.dashboard-navbar {
+	background: rgba(255,255,255,0.97);
+	box-shadow: 0 2px 16px #2563eb22;
+	border-bottom-left-radius: 1.2rem;
+	border-bottom-right-radius: 1.2rem;
+}
+.user-btn {
+	cursor: pointer;
+	border: none;
+	background: none;
+	font-size: 1rem;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+.user-dropdown {
+	min-width: 220px;
+	box-shadow: 0 4px 24px #2563eb22;
+	border-radius: 1rem;
+	background: #fff;
+	z-index: 100;
+}
+
+/* Sidebar Dashboard */
+.sidebar-dashboard {
+	min-width: 210px;
+	max-width: 240px;
+	background: #fff;
+	box-shadow: 0 2px 16px #2563eb22;
+	border-radius: 1.2rem;
+	padding: 2rem 1.2rem 1.2rem 1.2rem;
+	margin-right: 2rem;
+	margin-top: 1rem;
+	height: calc(100vh - 5rem);
+	position: sticky;
+	top: 5rem;
+}
+.sidebar-link {
+	display: block;
+	padding: 0.7rem 1.1rem;
+	border-radius: 0.6rem;
+	color: #1e3a8a;
+	font-weight: 500;
+	text-decoration: none;
+	transition: background 0.16s, color 0.16s;
+}
+.sidebar-link:hover, .sidebar-link.active {
+	background: #2563eb22;
+	color: #2563eb;
+}
+/* Home Navbar styles */
+.home-navbar {
+	background: rgba(255,255,255,0.97);
+	box-shadow: 0 2px 16px #2563eb22;
+	border-bottom-left-radius: 1.2rem;
+	border-bottom-right-radius: 1.2rem;
+}
+.home-navbar-btn {
+	color: #1e3a8a;
+	font-weight: 500;
+	font-size: 1.08rem;
+	padding: 0.5rem 1.2rem;
+	border-radius: 0.5rem;
+	background: transparent;
+	transition: background 0.18s, color 0.18s, transform 0.12s;
+	text-decoration: none;
+	outline: none;
+}
+.home-navbar-btn:hover, .home-navbar-btn:focus {
+	background: #2563eb22;
+	color: #2563eb;
+	transform: translateY(-2px) scale(1.06);
+	box-shadow: 0 2px 8px #2563eb22;
+}
+.home-navbar-btn.home-navbar-btn-cta {
+	background: #2563eb;
+	color: #fff;
+	font-weight: 700;
+	box-shadow: 0 2px 8px #2563eb33;
+	border-radius: 0.7rem;
+	padding: 0.5rem 1.5rem;
+	margin-left: 1.2rem;
+}
+.home-navbar-btn.home-navbar-btn-cta:hover, .home-navbar-btn.home-navbar-btn-cta:focus {
+	background: #1e40af;
+	color: #fff;
+}
+/* Navbar button animations and style */
+.navbar-btn {
+	padding: 0.5rem 1.1rem;
+	margin: 0 0.2rem;
+	border-radius: 0.5rem;
+	font-weight: 500;
+	color: #1e3a8a;
+	background: transparent;
+	transition: background 0.18s, color 0.18s, transform 0.12s;
+	text-decoration: none;
+	position: relative;
+	outline: none;
+}
+.navbar-btn:hover:not(.navbar-btn-disabled), .navbar-btn:focus:not(.navbar-btn-disabled) {
+	background: #2563eb22;
+	color: #2563eb;
+	transform: translateY(-2px) scale(1.06);
+	box-shadow: 0 2px 8px #2563eb22;
+}
+.navbar-btn:active:not(.navbar-btn-disabled) {
+	background: #2563eb33;
+	color: #1e40af;
+	transform: scale(0.97);
+}
+.navbar-btn.active {
+	background: #2563eb;
+	color: #fff;
+}
+.navbar-btn-disabled {
+	pointer-events: none;
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+.animate-navbar-btn {
+	animation: fadeIn 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(30px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+	animation: fadeIn 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+@keyframes shake {
+	0%, 100% { transform: translateX(0); }
+	20%, 60% { transform: translateX(-8px); }
+	40%, 80% { transform: translateX(8px); }
+}
+.animate-shake {
+	animation: shake 0.4s;
+}
+
+/* Login page styles */
+.login-page, .register-page {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #60a5fa 100%);
+}
+.login-card {
+	box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+	border-radius: 1.5rem;
+	background: rgba(255,255,255,0.92);
+	backdrop-filter: blur(2px);
+}
+.drop-shadow-lg {
+	filter: drop-shadow(0 4px 16px rgba(37,99,235,0.18));
+}
+.form-input {
+	border: 1px solid #d1d5db;
+	border-radius: 0.5rem;
+	padding: 0.75rem 1rem;
+	font-size: 1rem;
+	transition: border 0.2s;
+}
+.form-input:focus {
+	border-color: #2563eb;
+	outline: none;
+}
+.btn-primary {
+	background: #2563eb;
+	color: #fff;
+	font-weight: 600;
+	border: none;
+	border-radius: 0.5rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.btn-primary:hover {
+	background: #1d4ed8;
+}
+.error-message {
+	color: #b91c1c;
+	background: #fee2e2;
+	border-radius: 0.5rem;
+	padding: 0.75rem 1rem;
+	margin-top: 1rem;
+	font-weight: 500;
+}
+
+
